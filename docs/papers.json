@@ -1,6 +1,34 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "papers": [
+    {
+      "doi": "10.1016/j.biortech.2026.136275",
+      "title": "Biomass-derived hard carbon anodes for sodium-ion batteries: A critical review of structure engineering, sodium storage mechanisms, and practical performance",
+      "journal": "Bioresource Technology",
+      "issn": "0960-8524",
+      "published": "2027-02-01",
+      "authors": [
+        "Yifan Chen",
+        "Zhaojun Wu",
+        "Bingzhou Bai",
+        "Xukang Yu",
+        "Li Fu",
+        "Hao Wu",
+        "et al."
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.biortech.2026.136275",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": null,
+      "impact_source": null,
+      "added": "2026-11-29",
+      "id": "biomassderivedhardcarbonanodesforsodiumionbatteriesacritical"
+    },
     {
       "doi": "10.1002/ange.5975631",
       "title": "A Scalable Presodiation Strategy Enabling Dry‐Air‐Processable Hard Carbon Anodes for High Energy Sodium‐Ion Batteries",
