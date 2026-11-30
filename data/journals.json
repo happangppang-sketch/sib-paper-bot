@@ -88,5 +88,15 @@
     "value": 16.1,
     "journal": "Angewandte Chemie",
     "checked": "2026-11-27"
+  },
+  "gemini:bioresource technology": {
+    "value": 9.7,
+    "journal": "Bioresource Technology",
+    "checked": "2026-11-30"
+  },
+  "gemini:inorganic chemistry communications": {
+    "value": 4.4,
+    "journal": "Inorganic Chemistry Communications",
+    "checked": "2026-11-30"
   }
 }
