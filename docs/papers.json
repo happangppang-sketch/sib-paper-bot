@@ -1,6 +1,32 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "papers": [
+    {
+      "doi": "10.1016/j.electacta.2026.150482",
+      "title": "Pitch-Guided pore-topology reconstruction of hard carbon for high-efficiency sodium-ion storage",
+      "journal": "Electrochimica Acta",
+      "issn": "0013-4686",
+      "published": "2027-01-01",
+      "authors": [
+        "Wenxin Wu",
+        "Yaduo Jia",
+        "Xinli Guo",
+        "Qingkai Yu",
+        "Gongkai Wang"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.electacta.2026.150482",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": 5.5,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-01",
+      "id": "pitchguidedporetopologyreconstructionofhardcarbonforhigheffi"
+    },
     {
       "doi": "10.1016/j.inoche.2026.117940",
       "title": "Oxygen‑phosphorus co-doped hard carbon enabling stable interfacial chemistry for high-performance sodium-ion battery anodes",

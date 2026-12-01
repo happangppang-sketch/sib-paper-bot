@@ -98,5 +98,10 @@
     "value": 4.4,
     "journal": "Inorganic Chemistry Communications",
     "checked": "2026-11-30"
+  },
+  "gemini:electrochimica acta": {
+    "value": 5.5,
+    "journal": "Electrochimica Acta",
+    "checked": "2026-12-01"
   }
 }
