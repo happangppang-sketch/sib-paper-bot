@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "papers": [
+    {
+      "doi": "10.1016/j.mseb.2026.120051",
+      "title": "Bismuth-mediated “ordered-disordered” coupled hard carbon with expanded interlayer spacing for high-rate sodium-ion batteries",
+      "journal": "Materials Science and Engineering: B",
+      "issn": "0921-5107",
+      "published": "2027-03-01",
+      "authors": [
+        "Jialian Chen",
+        "Xu Qin",
+        "Weiping Lai"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.mseb.2026.120051",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": null,
+      "impact_source": null,
+      "added": "2026-12-04",
+      "id": "bismuthmediatedordereddisorderedcoupledhardcarbonwithexpande"
+    },
     {
       "doi": "10.1016/j.carbon.2026.122290",
       "title": "GRAPHENE-ENCASED HARD CARBON AS A HIGH-PERFORMANCE ANODE FOR SODIUM-ION BATTERIES",
