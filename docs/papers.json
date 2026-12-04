@@ -2,6 +2,38 @@
   "updated": "2026-12-04",
   "papers": [
     {
+      "doi": "10.1002/adfm.79739",
+      "title": "Hard Carbon‐Coated Hard Carbon Beyond Conventional Soft Carbon Coating for Superior Initial Coulombic Efficiency and Plateau Sodium Storage",
+      "journal": "Advanced Functional Materials",
+      "issn": "1616-301X",
+      "published": "2026-11-30",
+      "authors": [
+        "Yonghui Zhang",
+        "Chenhui Hao",
+        "Junqing Ma",
+        "Zhongzheng Yin",
+        "Haowen Li",
+        "Li Song",
+        "et al."
+      ],
+      "abstract": "ABSTRACT Hard carbon (HC) is the commercial anode material for sodium‐ion batteries, where interfacial and core carbon framework regulation is crucial for initial Coulombic efficiency (ICE) and specific capacity. Soft carbon (SC) coating is a well‐known interfacial modification strategy. However, SC lacks Na‐storage capability, Na + diffusion is restricted, and coating SC generally cannot tailor the core framework, collectively limiting material utilization. Herein, we propose a HC‐coated HC (HC@HC) structure, instead of SC coating, that simultaneously regulates surface and core frameworks, boosting material utilization for robust Na‐storage. Benefiting from zinc catalysis, zinc gluconate‐derived HC (ZGHC) coating has a low‐defect, pseudo‐graphitic, closed‐pore structure, enabling fast Na + diffusion, high ICE, and additional Na‐storage, while the activated carbon‐derived HC (AHC) core is also catalytically tailored into T‐AHC enriched with microcrystalline domains and closed pores, providing fast electron transport and more Na‐storage sites. The optimized T‐AHC@ZGHC delivers 428.32 mAh g − 1 (291.02 mAh g −1 plateau) specific capacity with 91.2% ICE at 20 mA g −1 , retains 285.67 mAh g −1 at 2000 mA g −1 , and in an Ah‐level pouch cell delivers high energy density of 204.52 Wh kg −1 with 70.8% capacity retention at 6 C. We reveal a new paradigm for designing advanced HC for superior Na‐storage.",
+      "url": "https://doi.org/10.1002/adfm.79739",
+      "citations": 0,
+      "score": 9.5,
+      "summary_ko": "활성탄 코어에 아연 촉매 하드카본을 코팅해 428.32 mAh/g 용량과 91.2% ICE를 달성함.",
+      "key_points": [
+        "소프트카본 코팅 대신 촉매 유래 하드카본을 코팅하는 HC@HC 복합 구조 설계",
+        "20 mA/g에서 428.32 mAh/g(플래토 291.02) 및 ICE 91.2% 구현",
+        "2000 mA/g에서 285.67 mAh/g 유지 및 Ah급 파우치셀에서 204.52 Wh/kg 기록"
+      ],
+      "why_read": "표면 코팅과 코어 탄소 골격을 동시에 엔지니어링하여 ICE와 플래토 용량을 극대화한 우수 논문입니다.",
+      "kind": "new",
+      "impact": 18.5,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-04",
+      "id": "hardcarboncoatedhardcarbonbeyondconventionalsoftcarboncoatin"
+    },
+    {
       "doi": "10.1016/j.mseb.2026.120051",
       "title": "Bismuth-mediated “ordered-disordered” coupled hard carbon with expanded interlayer spacing for high-rate sodium-ion batteries",
       "journal": "Materials Science and Engineering: B",
@@ -20,8 +52,8 @@
       "key_points": [],
       "why_read": "",
       "kind": "new",
-      "impact": null,
-      "impact_source": null,
+      "impact": 3.9,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
       "added": "2026-12-04",
       "id": "bismuthmediatedordereddisorderedcoupledhardcarbonwithexpande"
     },

@@ -103,5 +103,15 @@
     "value": 5.5,
     "journal": "Electrochimica Acta",
     "checked": "2026-12-01"
+  },
+  "gemini:advanced functional materials": {
+    "value": 18.5,
+    "journal": "Advanced Functional Materials",
+    "checked": "2026-12-04"
+  },
+  "gemini:materials science and engineering: b": {
+    "value": 3.9,
+    "journal": "Materials Science and Engineering: B",
+    "checked": "2026-12-04"
   }
 }
