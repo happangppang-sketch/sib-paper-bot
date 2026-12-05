@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "papers": [
+    {
+      "doi": "10.1002/smll.76773",
+      "title": "Foam‐Carbon Surface Reconstruction for Fast and Durable Sodium Storage in Lignite‐Derived Hard Carbon",
+      "journal": "Small",
+      "issn": "1613-6810",
+      "published": "2026-11-17",
+      "authors": [
+        "Xinyao Yuan",
+        "Fan Zhuo",
+        "Hong Gao",
+        "Yuxiu Xing",
+        "Shijian Wang",
+        "Yufei Zhao",
+        "et al."
+      ],
+      "abstract": "ABSTRACT Developing low‐cost hard carbon anodes that simultaneously achieve high initial Coulombic efficiency, rapid sodium‐storage kinetics, and long‐term durability remains a major challenge for the practical application of sodium–ion batteries. Herein, inspired by hierarchical porous architectures, we report a starch‐derived carbon foam coating strategy to reconstruct the surface of lignite‐derived hard carbon. The ultrathin carbon foam layer provides interconnected Na + transport channels, accessible storage sites, and enriched oxygen‐containing surface species. Easter‐associated interfacial coupling promotes carbon‐layer rearrangement and closed‐pore development during carbonization, thereby integrating rapid Na + transport with enhanced sodium storage. As a result, the optimized hard carbon delivers a reversible capacity of 401.4 mAh g −1 , a high initial Coulombic efficiency of 91.7%, and outstanding cycling stability, retaining 75.8% of its capacity after 15 000 cycles. Comprehensive electrochemical analyses and density functional theory calculations reveal that the reconstructed architecture lowers sodium‐ion diffusion barriers and promotes synergistic adsorption, interlayer insertion, and nanopore filling. A full sodium–ion battery assembled with Na 3 V 2 (PO 4 ) 3 further demonstrates the practical feasibility of the reconstructed hard carbon anode. This work establishes foam‐carbon surface reconstruction as an effective interface‐engineering strategy for activating low‐rank coal toward practical hard carbon anodes and provides a general pathway for sustainable carbon materials in next‐generation SIBs.",
+      "url": "https://doi.org/10.1002/smll.76773",
+      "citations": 0,
+      "score": 9.5,
+      "summary_ko": "전분 유래 탄소폼으로 갈탄을 표면 개질하여 401.4 mAh g−1, ICE 91.7%, 15000사이클 수명을 달성함.",
+      "key_points": [
+        "초박형 탄소폼 코팅을 통한 계면 결합 및 폐기공 형성 유도",
+        "가역 용량 401.4 mAh g−1 및 91.7%의 매우 높은 초기쿨롱효율(ICE) 달성",
+        "15,000사이클 후 75.8% 용량 유지 및 Na3V2(PO4)3 풀셀 검증"
+      ],
+      "why_read": "저급 석탄 음극재의 낮은 ICE와 속도 특성을 표면 재구성으로 극복한 우수한 연구입니다.",
+      "kind": "new",
+      "impact": 13.0,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-05",
+      "id": "foamcarbonsurfacereconstructionforfastanddurablesodiumstorag"
+    },
     {
       "doi": "10.1002/adfm.79739",
       "title": "Hard Carbon‐Coated Hard Carbon Beyond Conventional Soft Carbon Coating for Superior Initial Coulombic Efficiency and Plateau Sodium Storage",
