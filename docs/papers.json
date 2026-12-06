@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "papers": [
+    {
+      "doi": "10.1021/acsaelm.6c01801",
+      "title": "Recent Advances in Structure−Interface Synergistic Engineering of Hard-Carbon Anodes for Practical Sodium-Ion Batteries",
+      "journal": "ACS Applied Electronic Materials",
+      "issn": "2637-6113",
+      "published": "2026-11-30",
+      "authors": [
+        "Dongfang Yang",
+        "Minghao Chen",
+        "Junlong Tang",
+        "Juanjuan Wang",
+        "Wenqing Wei",
+        "Wanli Wang",
+        "et al."
+      ],
+      "abstract": "Abstract Hard carbon is a promising anode for practical sodium-ion batteries because of its low sodiation potential, reversible capacity, structural stability, and diverse precursor availability. A connected framework links intrinsic Na-storage potential, electrochemical utilization, and practically realizable cell-level value. We first examine multiscale structural descriptors and present a qualitative framework for potentially overlapping defect adsorption, interlayer insertion, pore-wall accumulation, and Na-cluster formation, with experimental observations and mechanistic interpretations identified explicitly. Local Na−carbon interactions define the energetic basis for reversible storage, and Na+ accessibility and transport kinetics govern utilization under specified electrochemical conditions. Electrode and full-cell measurements establish practical transferability. Structural and interfacial engineering encompasses precursor topology and thermal conversion, pore-mouth sieving and desolvation, spatial formation of the solid electrolyte interphase (SEI), and particle and composite-electrode interfaces. Sodium-inventory balance, electrode matching, and compensation strategies govern the conversion of accessible capacity into full-cell energy and durability. Their practical consequences are evaluated through initial Coulombic efficiency (ICE), electrode balancing, areal capacity, calendered density, electrolyte-to-capacity ratio, and cell energy density. Fast charging, low-temperature operation, safety, scalable manufacturing, cost, and environmental impact are assessed within defined cell and process boundaries. A four-level evidence hierarchy connects material, electrode, full-cell, and engineering demonstrations to their documented conditions. Outstanding questions concern causal capacity quantification, dynamic pore−solvation−SEI interactions, the operating boundary between confined Na clusters and external sodium deposition, and prediction across material and cell scales. The resulting validation roadmap links mechanistic understanding to electrode screening and Ah-scale verification, providing a basis for translating structural and interfacial improvements into reproducible cell performance.",
+      "url": "https://doi.org/10.1021/acsaelm.6c01801",
+      "citations": 0,
+      "score": 9,
+      "summary_ko": "하드카본의 결함 흡착·층간 삽입·나노클러스터 메커니즘과 ICE 및 풀셀 적용성을 다룬 포괄적 리뷰.",
+      "key_points": [
+        "결함 흡착, 층간 삽입, 세공벽 축적, Na 클러스터 메커니즘 분석",
+        "전구체 열변환 및 기공 입구 체질/탈용매화 계면 엔지니어링",
+        "ICE, 전극 밸런싱, 풀셀 에너지 밀도 등 실용화 지표 평가"
+      ],
+      "why_read": "소재 미세구조부터 전극 및 풀셀 실용화 수준까지 고려해야 할 핵심 공학 지표를 연결해 줍니다.",
+      "kind": "new",
+      "impact": 4.3,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-06",
+      "id": "recentadvancesinstructureinterfacesynergisticengineeringofha"
+    },
     {
       "doi": "10.1002/smll.76773",
       "title": "Foam‐Carbon Surface Reconstruction for Fast and Durable Sodium Storage in Lignite‐Derived Hard Carbon",

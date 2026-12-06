@@ -113,5 +113,10 @@
     "value": 3.9,
     "journal": "Materials Science and Engineering: B",
     "checked": "2026-12-04"
+  },
+  "gemini:acs applied electronic materials": {
+    "value": 4.3,
+    "journal": "ACS Applied Electronic Materials",
+    "checked": "2026-12-06"
   }
 }
