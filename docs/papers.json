@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "papers": [
+    {
+      "doi": "10.1016/j.ces.2026.125844",
+      "title": "Pre-oxidation-engineered freestanding hard carbon for high-efficiency and rapid sodium storage",
+      "journal": "Chemical Engineering Science",
+      "issn": "0009-2509",
+      "published": "2027-04-01",
+      "authors": [
+        "Chen Chen",
+        "Yuyao Ma",
+        "Jiapei Li",
+        "Tinglong Zhang",
+        "Xue Bai",
+        "Yehua Shen"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.ces.2026.125844",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": null,
+      "impact_source": null,
+      "added": "2026-12-08",
+      "id": "preoxidationengineeredfreestandinghardcarbonforhighefficienc"
+    },
     {
       "doi": "10.1016/j.jpowsour.2026.242109",
       "title": "High-value recycling of retired wind-blade balsa wood into fast and efficient hard carbon anodes for sodium ion batteries",
