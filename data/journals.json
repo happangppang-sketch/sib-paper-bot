@@ -118,5 +118,20 @@
     "value": 4.3,
     "journal": "ACS Applied Electronic Materials",
     "checked": "2026-12-06"
+  },
+  "gemini:chemical engineering science": {
+    "value": 4.1,
+    "journal": "Chemical Engineering Science",
+    "checked": "2026-12-09"
+  },
+  "gemini:journal of materials chemistry a": {
+    "value": 10.7,
+    "journal": "Journal of Materials Chemistry A",
+    "checked": "2026-12-09"
+  },
+  "gemini:journal of power sources": {
+    "value": 8.1,
+    "journal": "Journal of Power Sources",
+    "checked": "2026-12-09"
   }
 }

@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "papers": [
+    {
+      "doi": "10.1039/d6ta08454k",
+      "title": "Reconciling pore closure with ion accessibility for high-rate and stable sodium storage in hard carbon",
+      "journal": "Journal of Materials Chemistry A",
+      "issn": "2050-7488",
+      "published": "2026-01-01",
+      "authors": [
+        "Bowen Wang",
+        "Hao Yang",
+        "Mingshun Yang",
+        "Qing Xu",
+        "Zihao Yang",
+        "Huan Li",
+        "et al."
+      ],
+      "abstract": "An intermediate hold at 800 °C yields hard carbon that combines confined cavities with retained subnanometre porosity. PHC-800 delivers 302.0 mAh g −1 at 1 A g −1 , with 78.0% of the capacity in the low-voltage plateau.",
+      "url": "https://doi.org/10.1039/d6ta08454k",
+      "citations": 0,
+      "score": 9.0,
+      "summary_ko": "800도 중간 열처리로 폐쇄 기공과 나노 통로를 공존시켜 1 A/g에서 302.0 mAh/g 구현.",
+      "key_points": [
+        "800 °C 중간 유지 공정으로 갇힌 캐비티와 서브나노 기공 동시 확보",
+        "1 A/g 고율에서 302.0 mAh/g 용량 및 평탄 영역 비율 78.0% 달성",
+        "기공 폐쇄와 나트륨 이온 접근성 간의 트레이드오프 극복"
+      ],
+      "why_read": "하드카본의 오랜 난제인 고평탄 용량(폐쇄 기공)과 고출력 특성(이온 통로)의 모순을 온도 제어만으로 해결한 모범적 연구입니다.",
+      "kind": "new",
+      "impact": 10.7,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-09",
+      "id": "reconcilingporeclosurewithionaccessibilityforhighrateandstab"
+    },
     {
       "doi": "10.1016/j.ces.2026.125844",
       "title": "Pre-oxidation-engineered freestanding hard carbon for high-efficiency and rapid sodium storage",
@@ -23,8 +55,8 @@
       "key_points": [],
       "why_read": "",
       "kind": "new",
-      "impact": null,
-      "impact_source": null,
+      "impact": 4.1,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
       "added": "2026-12-08",
       "id": "preoxidationengineeredfreestandinghardcarbonforhighefficienc"
     },
@@ -50,8 +82,8 @@
       "key_points": [],
       "why_read": "",
       "kind": "new",
-      "impact": null,
-      "impact_source": null,
+      "impact": 8.1,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
       "added": "2026-12-07",
       "id": "highvaluerecyclingofretiredwindbladebalsawoodintofastandeffi"
     },
