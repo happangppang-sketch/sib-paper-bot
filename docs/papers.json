@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "papers": [
+    {
+      "doi": "10.1002/adfm.80161",
+      "title": "Enabling Ultra‐Stable Hard Carbon Anode via Spatial Configuration Engineering for Sodium‐Ion Batteries",
+      "journal": "Advanced Functional Materials",
+      "issn": "1616-301X",
+      "published": "2026-12-09",
+      "authors": [
+        "Jingjing Yu",
+        "Chonglin Xiao",
+        "Meng Gu",
+        "Zengqi Huang",
+        "Longbin Li",
+        "Jiancong Xu",
+        "et al."
+      ],
+      "abstract": "ABSTRACT Tuning the formation of closed pores plays a crucial role in achieving high‐performance hard carbon (HC) anodes. However, few studies have focused on the intrinsic chemical structure of polymer precursors at the molecular level to realize independent and controllable regulation of closed pores. In this work, four phenolic resin derivatives grafted with different sterically hindered groups were designed and synthesized via spatial configuration engineering to establish the closed pores formation mechanisms and its impact on sodium storage performance. We find that the co‐introduction of phenyl rings and tert‐butyl groups enlarges the fractional free volume inside the polymer precursor, which further promotes the formation of short‐range disordered carbon layers in the subsequent carbonization and ultimately favors the generation of more closed pores. Furthermore, the adamantyl group imposes overly severe steric hindrance that hinders sufficient cross‐linking of precursors in the polymerization stage, which readily triggers the collapse of carbon layers upon pyrolysis. The optimized sample delivers a high reversible capacity of 337.8 mAh g −1 and ultra‐stable cycling stability (0.0028% capacity decay per cycle over 10 000 cycles at 5.0 C). This work enriches the understanding of the closed pores formation in the polymer‐derived HC at molecular‐level, stimulating the development of high‐energy‐density sodium‐ion batteries.",
+      "url": "https://doi.org/10.1002/adfm.80161",
+      "citations": 0,
+      "score": 9.5,
+      "summary_ko": "페놀 수지에 입체장애를 제어해 합성한 하드카본이 337.8 mAh/g 및 5.0C 1만 회 초장수명을 달성함.",
+      "key_points": [
+        "페닐기와 tert-뷰틸기 동시 도입으로 자유부피 확장 및 폐기공 형성 촉진",
+        "과도한 입체장애(아다만틸기)는 중합 가교를 방해해 탄화 시 구조 붕괴 유발",
+        "가역용량 337.8 mAh/g 및 5.0C에서 사이클당 0.0028% 감쇠"
+      ],
+      "why_read": "고분자 전구체의 분자 수준 입체구조 설계를 통해 폐기공을 형성하고 경이로운 사이클 수명을 구현한 수작입니다.",
+      "kind": "new",
+      "impact": 18.5,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-10",
+      "id": "enablingultrastablehardcarbonanodeviaspatialconfigurationeng"
+    },
     {
       "doi": "10.1039/d6ta08454k",
       "title": "Reconciling pore closure with ion accessibility for high-rate and stable sodium storage in hard carbon",
