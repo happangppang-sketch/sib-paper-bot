@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "papers": [
+    {
+      "doi": "10.1016/j.carbon.2026.122415",
+      "title": "Alkali-enabled passivation during lignin carbonization in air for hard-carbon sodium-ion anodes",
+      "journal": "Carbon",
+      "issn": "0008-6223",
+      "published": "2027-02-01",
+      "authors": [
+        "Arif Efendi",
+        "Riki Kato",
+        "Israel Ortiz-Anaya",
+        "Mengxuan Zhang",
+        "Hirotomo Nishihara",
+        "Yuta Nishina"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.carbon.2026.122415",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": 10.5,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-11",
+      "id": "alkalienabledpassivationduringlignincarbonizationinairforhar"
+    },
     {
       "doi": "10.1002/adfm.80161",
       "title": "Enabling Ultra‐Stable Hard Carbon Anode via Spatial Configuration Engineering for Sodium‐Ion Batteries",
