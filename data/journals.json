@@ -133,5 +133,10 @@
     "value": 8.1,
     "journal": "Journal of Power Sources",
     "checked": "2026-12-09"
+  },
+  "gemini:energy & fuels": {
+    "value": 5.2,
+    "journal": "Energy & Fuels",
+    "checked": "2026-12-12"
   }
 }

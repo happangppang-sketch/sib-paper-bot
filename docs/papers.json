@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "papers": [
+    {
+      "doi": "10.1021/acs.energyfuels.6c03238",
+      "title": "Review on the Characterization and Construction of Closed Pores in Hard-Carbon Anodes for Sodium-Ion Batteries",
+      "journal": "Energy & Fuels",
+      "issn": "0887-0624",
+      "published": "2026-11-24",
+      "authors": [
+        "Jinying Hou",
+        "Juan Xin",
+        "Mingzhu Wei",
+        "Yanping Ma",
+        "Jing Tang",
+        "Hong Dong"
+      ],
+      "abstract": "Abstract Hard carbon (HC) is a promising anode material for sodium-ion batteries (SIBs) due to its low cost and high sodium storage performance. Closed pores are crucial in determining the plateau and overall sodium storage capacities of HC anodes; however, HCs are difficult to construct and characterize owing to the amorphous nature and structural complexity of HC. Hence, the applicability of HC anodes in high-energy-density SIBs is limited. This review focuses on the strategies for characterizing and constructing closed pores in HC anodes for SIBs, providing theoretical support for the design and commercialization of high-performance HC materials. In terms of characterization, the applications and limitations of techniques used to analyze closed-pore structures and their sodium storage behavior (e.g., small-angle X-ray scattering, high-resolution transmission electron microscopy, Raman spectroscopy, and nuclear magnetic resonance spectroscopy), highlighting the importance of multimethod collaborative characterization. Moreover, construction strategies, focusing on internal-structure adjustment during high-temperature carbonization and closed-pore formation. This work provides guidance for understanding the mechanisms of sodium storage in HC anodes and improving their performance in SIBs.",
+      "url": "https://doi.org/10.1021/acs.energyfuels.6c03238",
+      "citations": 0,
+      "score": 9,
+      "summary_ko": "나트륨이온전지용 하드카본 음극의 플랫폼 용량을 결정하는 폐쇄 기공의 형성 전략과 고급 분석 기술(SAXS, NMR 등) 총설.",
+      "key_points": [
+        "폐쇄 기공이 플랫폼 및 전체 나트륨 저장 용량을 결정",
+        "SAXS, HRTEM, 라만, NMR 등 다각적 분석 기술의 적용과 한계",
+        "고온 탄화 과정에서의 구조 조절 및 폐쇄 기공 형성 전략 제시"
+      ],
+      "why_read": "고용량 하드카본 연구의 핵심인 폐쇄 기공의 정밀 분석 기법과 구조 제어 이론을 종합적으로 학습할 수 있습니다.",
+      "kind": "new",
+      "impact": 5.2,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-12",
+      "id": "reviewonthecharacterizationandconstructionofclosedporesinhar"
+    },
     {
       "doi": "10.1016/j.carbon.2026.122415",
       "title": "Alkali-enabled passivation during lignin carbonization in air for hard-carbon sodium-ion anodes",
