@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "papers": [
+    {
+      "doi": "10.1002/cnl2.70221",
+      "title": "Synergistic Modulation of Pore Structure and Surface Defect of Biomass‐Based Hard Carbons to Boost Sodium Storage Performance via Interface Engineering",
+      "journal": "Carbon Neutralization",
+      "issn": "2769-3333",
+      "published": "2026-11-23",
+      "authors": [
+        "Xunhui Lei",
+        "Ying Yang",
+        "Lei Zhang",
+        "Qinghua Tian",
+        "Shuo Wang",
+        "Zikun Li",
+        "et al."
+      ],
+      "abstract": "ABSTRACT The resource recovery, clean disposal, and high‐value utilization of the waste biomass are the critical and strategic goals for the sustainable development of the global ecological environment. This study employs reed as a precursor to synthesize hard carbon materials for sodium‐ion batteries. The waste reed‐based hard carbon optimized by building a thick disordered carbon coating layer on the surface delivers a reversible specific capacity of 330 mAh g −1 and an initial Coulombic efficiency of 88%. The enhancement of sodium storage performance is attributed to the introduced disordered carbon coating layer, which reduces surface defects, decreases the specific surface area, and optimizes the pore structure, thereby facilitating the formation of a thin, uniform, and flat SEI layer richer in NaF during the sodiation/desodiation process. Moreover, techno‐economic assessments validate the economic feasibility of the disordered carbon coating, demonstrating a 6% enhancement in both gravimetric and volumetric energy density of the sodium‐ion battery pack along with a 6% reduction in material and cell costs. These findings provide new insights and pave the way for the scalable commercialization of waste biomass‐derived hard carbon and sodium‐ion batteries through a surface disordered carbon coating strategy that synergistically modulates the structure and performance.",
+      "url": "https://doi.org/10.1002/cnl2.70221",
+      "citations": 0,
+      "score": 9.0,
+      "summary_ko": "갈대 하드카본 표면에 무질서 탄소를 코팅해 ICE 88%와 330 mAh g−1을 달성함.",
+      "key_points": [
+        "갈대 전구체 표면에 두꺼운 무질서 탄소 코팅층 형성",
+        "표면 결함 억제로 88%의 높은 ICE 및 NaF 풍부 SEI 유도",
+        "330 mAh g-1 용량 확보 및 셀 원가 6% 절감 타당성 입증"
+      ],
+      "why_read": "하드카본 음극의 고질적 단점인 낮은 ICE를 표면 엔지니어링으로 88%까지 대폭 끌어올린 실용성 높은 연구입니다.",
+      "kind": "new",
+      "impact": null,
+      "impact_source": null,
+      "added": "2026-12-13",
+      "id": "synergisticmodulationofporestructureandsurfacedefectofbiomas"
+    },
     {
       "doi": "10.1021/acs.energyfuels.6c03238",
       "title": "Review on the Characterization and Construction of Closed Pores in Hard-Carbon Anodes for Sodium-Ion Batteries",

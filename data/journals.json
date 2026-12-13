@@ -138,5 +138,10 @@
     "value": 5.2,
     "journal": "Energy & Fuels",
     "checked": "2026-12-12"
+  },
+  "gemini:carbon neutralization": {
+    "value": null,
+    "journal": "Carbon Neutralization",
+    "checked": "2026-12-13"
   }
 }
