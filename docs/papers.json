@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "papers": [
+    {
+      "doi": "10.1016/j.jechem.2026.11.016",
+      "title": "Bridging-group chemistry regulating radical evolution and pore formation in hard carbon for sodium storage",
+      "journal": "Journal of Energy Chemistry",
+      "issn": "2095-4956",
+      "published": "2027-03-01",
+      "authors": [
+        "Jie Qiao",
+        "Tao Yang",
+        "Yan Song",
+        "Ning Zhao",
+        "Shijie Wu",
+        "Zhanjun Liu"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.jechem.2026.11.016",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": 14.0,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-16",
+      "id": "bridginggroupchemistryregulatingradicalevolutionandporeforma"
+    },
     {
       "doi": "10.1002/adma.76129",
       "title": "Delineating the Two‐Way Crossover Phenomenon in Sodium‐Ion Full Cells With Hard Carbon Anode and NFM111 Cathode",
