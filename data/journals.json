@@ -143,5 +143,15 @@
     "value": null,
     "journal": "Carbon Neutralization",
     "checked": "2026-12-13"
+  },
+  "gemini:advanced materials": {
+    "value": 27.4,
+    "journal": "Advanced Materials",
+    "checked": "2026-12-16"
+  },
+  "gemini:energy materials": {
+    "value": null,
+    "journal": "Energy Materials",
+    "checked": "2026-12-16"
   }
 }

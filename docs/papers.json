@@ -2,6 +2,38 @@
   "updated": "2026-12-16",
   "papers": [
     {
+      "doi": "10.20517/energymater.2026.326",
+      "title": "Mesoscale-reconstructed hard carbon nanosheets with nanopore clusters for durable sodium-ion storage",
+      "journal": "Energy Materials",
+      "issn": "2770-5900",
+      "published": "2026-12-14",
+      "authors": [
+        "Dongke Cai",
+        "Enting Wang",
+        "Shuai Jiang",
+        "Tiangui Zhang",
+        "Bing Li",
+        "Yan Meng",
+        "et al."
+      ],
+      "abstract": "Developing hard carbon anodes with efficient Na+ storage and long-term structural stability remains challenging because pore architecture and carbon framework organization are difficult to coordinate across multiple length scales. Herein, a mesoscale reconstruction strategy combined with in situ chemical foaming is developed to construct hard carbon nanosheets with localized nanopore clusters. The resulting carbon nanosheets feature an interconnected nanosheet framework with nanopore clusters, micropores, small mesopores, and N/O/S-containing polar sites, providing continuous ion-accessible pathways and localized storage environments. Electrochemical and kinetic analyses reveal reduced interfacial polarization and favorable Na+ diffusion, while depth-resolved X-ray photoelectron spectroscopy (XPS) and post-cycling structural analyses demonstrate a stable solid-electrolyte interphase (SEI) with a compositional gradient and preserved carbon framework. In situ Raman and X-ray diffraction (XRD) measurements support a potential-dependent multistage Na+ storage process involving surface adsorption, interlayer insertion, and low-potential pore filling. Density functional theory (DFT) calculations further indicate stronger interactions between Na+ and the carbon framework following N/O/S incorporation. Benefiting from the coordinated nanosheet-nanopore architecture, CNSDSF delivers 361.4 mAh g-1 at 0.1 A g-1 and retains 315.02 mAh g-1 after 1,000 cycles. At 10 A g-1, it maintains 80.3% capacity retention after 10,000 cycles. The full cell retains 84.5% of its capacity after 300 cycles. This work establishes a hierarchical structure-storage-stability relationship for designing durable hard carbon anodes.",
+      "url": "https://doi.org/10.20517/energymater.2026.326",
+      "citations": 0,
+      "score": 9.0,
+      "summary_ko": "화학 발포 나노시트 하드카본으로 0.1 A g−1에서 361.4 mAh g−1 및 10 A g−1에서 10,000사이클 후 80.3% 유지.",
+      "key_points": [
+        "화학적 발포를 이용해 나노기공 클러스터와 N/O/S 극성 사이트를 갖는 나노시트 합성",
+        "0.1 A g−1에서 361.4 mAh g−1 발현 및 10 A g−1에서 10,000사이클 초장수명 검증",
+        "in situ XRD 및 Raman으로 흡착-삽입-기공 채움의 다단계 저장 메커니즘 규명"
+      ],
+      "why_read": "나노시트 골격에 폐쇄형 나노기공을 집합화하여 10,000사이클의 초장수명과 다단계 저장 거동을 명확히 입증한 우수 논문입니다.",
+      "kind": "new",
+      "impact": null,
+      "impact_source": null,
+      "added": "2026-12-16",
+      "id": "mesoscalereconstructedhardcarbonnanosheetswithnanoporecluste"
+    },
+    {
       "doi": "10.1016/j.jechem.2026.11.016",
       "title": "Bridging-group chemistry regulating radical evolution and pore formation in hard carbon for sodium storage",
       "journal": "Journal of Energy Chemistry",
@@ -52,8 +84,8 @@
       ],
       "why_read": "단순 반쪽전지가 아닌 실전 풀셀 환경에서 하드카본 기공 충전 메커니즘이 열화되는 원인을 명확히 이해할 수 있습니다.",
       "kind": "new",
-      "impact": null,
-      "impact_source": null,
+      "impact": 27.4,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
       "added": "2026-12-14",
       "id": "delineatingthetwowaycrossoverphenomenoninsodiumionfullcellsw"
     },
