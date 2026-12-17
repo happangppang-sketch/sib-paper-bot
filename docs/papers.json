@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "papers": [
+    {
+      "doi": "10.1016/j.jpowsour.2026.242242",
+      "title": "Rational design of SnO2-decorated (N, S) co-doped coconut shell–derived hard carbon for high-performance sodium-ion batteries",
+      "journal": "Journal of Power Sources",
+      "issn": "0378-7753",
+      "published": "2027-02-01",
+      "authors": [
+        "Dhinesh Subramanian",
+        "Varun Kumar Singh",
+        "Yanbo Zhang",
+        "Yang Zhang"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.jpowsour.2026.242242",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": 8.1,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-17",
+      "id": "rationaldesignofsno2decoratednscodopedcoconutshellderivedhar"
+    },
     {
       "doi": "10.20517/energymater.2026.326",
       "title": "Mesoscale-reconstructed hard carbon nanosheets with nanopore clusters for durable sodium-ion storage",
