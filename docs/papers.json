@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "papers": [
+    {
+      "doi": "10.1002/cmt2.70068",
+      "title": "Multiscale Structural Engineering of Hard Carbon Anodes for Fast‐Charging Sodium‐Ion Batteries",
+      "journal": "cMat",
+      "issn": "2097-6356",
+      "published": "2026-12-17",
+      "authors": [
+        "Fanda Zeng",
+        "Jiahe Chen",
+        "Qixin Liu",
+        "Lulu Zhang",
+        "Zeeshan Ali",
+        "Daping Qiu",
+        "et al."
+      ],
+      "abstract": "ABSTRACT As sodium‐ion batteries move toward fast‐charging applications, the development and optimization of anode materials have become increasingly important. However, hard carbon (HC), one of the most promising anode materials, still faces significant challenges in achieving fast charging. Sodium storage in HC involves multiple processes, including surface adsorption, interlayer insertion, and pore filling, which differ markedly in kinetics. This review systematically summarizes how structural characteristics affect fast‐charging sodium storage in HC at the macroscopic, mesoscopic, and microscopic scales. At the macroscopic scale, emphasis is placed on how carbon morphologies of different dimensionalities regulate ion and electron transport. At the mesoscopic scale, the roles of open pores, closed pores, and the solid electrolyte interphase in electrolyte wetting, Na + transport, and interfacial stability are discussed. At the microscopic scale, the effects of interlayer spacing, defects, and heteroatoms on Na + adsorption, diffusion, and carbon microcrystalline structures are analyzed. Further emphasis is placed on the fact that improving the fast‐charging performance of HC requires the synergistic regulation of multiple structural features across different scales rather than optimizing a single structural parameter. This perspective guides the rational design of high‐performance HC anodes for fast charging.",
+      "url": "https://doi.org/10.1002/cmt2.70068",
+      "citations": 0,
+      "score": 9,
+      "summary_ko": "급속충전 SIB용 하드카본의 거시·중간·미시 스케일 구조 제어 및 다중 구조 인자 시너지 메커니즘 고찰",
+      "key_points": [
+        "거시적 형태, 중간 크기 개/폐기공 및 SEI, 미시적 층간간격/결함/도핑 영향 총망라",
+        "표면 흡착, 층간 삽입, 기공 충진 간의 반응 동역학 차이 규명",
+        "단일 인자가 아닌 다중 스케일 구조의 복합 제어 전략 제시"
+      ],
+      "why_read": "하드카본의 급속 충전 성능 저하 원인을 구조적 스케일별로 명쾌하게 정리하여 전극 설계 지침을 주는 필독 리뷰입니다.",
+      "kind": "new",
+      "impact": null,
+      "impact_source": null,
+      "added": "2026-12-19",
+      "id": "multiscalestructuralengineeringofhardcarbonanodesforfastchar"
+    },
     {
       "doi": "10.1016/j.carbon.2026.122408",
       "title": "Physical-field-induced turbostratic layer realignment and pore closure in hard carbon for large-capacity reversible sodium storage",

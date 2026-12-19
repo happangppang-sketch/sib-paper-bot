@@ -153,5 +153,10 @@
     "value": null,
     "journal": "Energy Materials",
     "checked": "2026-12-16"
+  },
+  "gemini:cmat": {
+    "value": null,
+    "journal": "cMat",
+    "checked": "2026-12-19"
   }
 }
