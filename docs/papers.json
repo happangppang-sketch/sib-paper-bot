@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "papers": [
+    {
+      "doi": "10.1002/adfm.80236",
+      "title": "Interfacial Electric Pump Enables Ultra‐Fast Charging in Hard Carbon Anodes for Ah‐Level Sodium‐Ion Batteries",
+      "journal": "Advanced Functional Materials",
+      "issn": "1616-301X",
+      "published": "2026-12-10",
+      "authors": [
+        "Anran Shi",
+        "Shengwei Dong",
+        "Shenglu Geng",
+        "Yan Zhang",
+        "Liang Deng",
+        "Yudong Li",
+        "et al."
+      ],
+      "abstract": "ABSTRACT The sluggish ion transport kinetics across traditional hard carbon (HC) anode interfaces represent a critical factor limiting the fast‐charging capability of sodium‐ion batteries. Here, we designed a solution that self‐driven rapid sodium ion transport across the interface between glassy metal‐organic framework (Gmof) and HC via interfacial work function differences and established a built‐in electric field to synergistically optimize interfacial ion diffusion. Theoretical calculations and simulations revealed that the interfacial electric field induced by work function differences in the Gmof‐coated HC (Gmof‐HC) anode can promote electron and ion transport while inducing the formation of a stable solid electrolyte interphase (SEI) enriched in inorganic components through pre‐desolvation behavior. Consequently, the Gmof‐HC can maintain a capacity retention of 92.5% after 1000 cycles under fast‐charging condition of 2 A g −1 . Notably, high‐loading performance is achieved, with exceptional rate capability and cycling stability (90.5% capacity retention over 200 cycles) under extreme conditions. This strategy offers a new perspective on the critical role of interface engineering in optimizing electrochemical energy storage with HC anodes.",
+      "url": "https://doi.org/10.1002/adfm.80236",
+      "citations": 0,
+      "score": 9.0,
+      "summary_ko": "Gmof 코팅 하드카본은 내장 전기장 형성을 통해 2 A g⁻¹ 고속 조건에서 1000사이클 후 92.5% 용량을 유지함.",
+      "key_points": [
+        "유리질 MOF와 하드카본 간 일함수 차이를 이용한 자가 구동 내장 전기장 형성",
+        "Na+ 탈용매화 촉진 및 무기물 성분이 풍부한 고안정 SEI 유도",
+        "2 A g⁻¹ 고속 충전에서 1000사이클 92.5%, 고로딩 200사이클 90.5% 수명 구현"
+      ],
+      "why_read": "일함수 차이를 이용한 계면 전기장 형성이라는 참신한 물리화학적 개념으로 하드카본의 급속 충전 한계를 돌파한 최상위 연구입니다.",
+      "kind": "new",
+      "impact": 18.5,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-20",
+      "id": "interfacialelectricpumpenablesultrafastcharginginhardcarbona"
+    },
     {
       "doi": "10.1002/cmt2.70068",
       "title": "Multiscale Structural Engineering of Hard Carbon Anodes for Fast‐Charging Sodium‐Ion Batteries",
