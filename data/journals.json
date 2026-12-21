@@ -158,5 +158,10 @@
     "value": null,
     "journal": "cMat",
     "checked": "2026-12-19"
+  },
+  "gemini:materials": {
+    "value": 3.1,
+    "journal": "Materials",
+    "checked": "2026-12-21"
   }
 }

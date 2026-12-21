@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "papers": [
+    {
+      "doi": "10.3390/ma19245271",
+      "title": "From Biomass to Battery Anodes: Linking Precursor Chemistry, Structural Design, and Evolution of Hard Carbon for Sodium-Ion Batteries",
+      "journal": "Materials",
+      "issn": "1996-1944",
+      "published": "2026-12-10",
+      "authors": [
+        "Junaid Aslam",
+        "Muhammad Arif Khan",
+        "Haoyu Feng",
+        "Chao Yang"
+      ],
+      "abstract": "Biomass-derived hard carbon is a promising sustainable anode material for sodium-ion batteries; however, variations in biomass composition and carbonization conditions create challenges in controlling its structural characteristics and electrochemical performance. Understanding the relationship between precursor chemistry, carbon evolution, and sodium-storage behaviour is therefore essential for developing reliable and high-performance anodes. This review examines how the chemical composition of biomass, particularly cellulose, hemicellulose, lignin, and naturally occurring inorganic constituents, influences carbon yield, structural development, defect formation, and pore architecture during thermal conversion. It further discusses the effects of pyrolysis, hydrothermal pretreatment, activation, and heteroatom modification on the resulting carbon structure. Particular attention is given to the relationships between interlayer spacing, defect distribution, open and closed pores, and sodium-storage mechanisms, including surface adsorption, interlayer insertion, and nanopore filling. The review also evaluates key challenges associated with precursor variability, initial Coulombic efficiency, process reproducibility, and large-scale production. Finally, structure–performance relationships and future research directions are discussed to guide the rational design of biomass-derived hard-carbon anodes for practical sodium-ion battery applications.",
+      "url": "https://doi.org/10.3390/ma19245271",
+      "citations": 0,
+      "score": 9,
+      "summary_ko": "바이오매스 화학 성분과 열분해 조건이 하드카본 미세구조 진화 및 나트륨 저장 거동에 미치는 영향을 다룬 리뷰.",
+      "key_points": [
+        "셀룰로오스·리그닌·무기 성분이 탄소 수율 및 기공에 주는 영향",
+        "층간 간격, 결함, 폐기공과 흡착·삽입·충진 메커니즘 상관성",
+        "ICE 개선 및 대량 합성 공정 재현성 확보를 위한 핵심 과제"
+      ],
+      "why_read": "바이오매스 구성 성분에 따른 탄소 구조 진화 과정과 나트륨 저장 메커니즘을 심도 있게 이해하는 데 큰 도움이 됩니다.",
+      "kind": "new",
+      "impact": 3.1,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-21",
+      "id": "frombiomasstobatteryanodeslinkingprecursorchemistrystructura"
+    },
     {
       "doi": "10.1002/adfm.80236",
       "title": "Interfacial Electric Pump Enables Ultra‐Fast Charging in Hard Carbon Anodes for Ah‐Level Sodium‐Ion Batteries",
