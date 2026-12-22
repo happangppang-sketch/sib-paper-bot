@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "papers": [
+    {
+      "doi": "10.1039/d6ta09119a",
+      "title": "Engineering internal pore-size distribution and graphitic-N configuration in hard carbon for high-efficiency sodium storage",
+      "journal": "Journal of Materials Chemistry A",
+      "issn": "2050-7488",
+      "published": "2027-01-01",
+      "authors": [
+        "Anteng Tao",
+        "Xiaoyu Chen",
+        "Huai Guan",
+        "Jiangpeng Li",
+        "Xinglong Gu",
+        "Erfeng Hu",
+        "et al."
+      ],
+      "abstract": "Precursor stoichiometry tunes volatile release and framework shrinkage, yielding hard carbon with a narrow internal pore-size distribution, graphitic N, and low accessible surface area, enabling high ICE and plateau capacity, and fast Na + kinetics.",
+      "url": "https://doi.org/10.1039/d6ta09119a",
+      "citations": 0,
+      "score": 8.5,
+      "summary_ko": "전구체 화학양론비 조절로 좁은 내부 기공과 흑연질 질소를 유도해 낮은 표면적, 고ICE 및 플래토 용량 달성.",
+      "key_points": [
+        "휘발분 방출 및 골격 수축 조절을 통한 좁은 내부 기공 형성",
+        "흑연질 질소(Graphitic-N) 도핑과 낮은 비표면적으로 부반응 억제",
+        "우수한 Na+ 이동 속도와 높은 플래토 용량 및 초기 쿨롱 효율 확보"
+      ],
+      "why_read": "플래토 용량과 ICE를 동시에 높이기 위한 핵심 요건인 내부 폐쇄 기공과 질소 도핑 구성을 분자 수준에서 제어하는 원리를 알 수 있습니다.",
+      "kind": "new",
+      "impact": 10.7,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-22",
+      "id": "engineeringinternalporesizedistributionandgraphiticnconfigur"
+    },
     {
       "doi": "10.3390/ma19245271",
       "title": "From Biomass to Battery Anodes: Linking Precursor Chemistry, Structural Design, and Evolution of Hard Carbon for Sodium-Ion Batteries",
