@@ -163,5 +163,10 @@
     "value": 3.1,
     "journal": "Materials",
     "checked": "2026-12-21"
+  },
+  "gemini:results in engineering": {
+    "value": 4.4,
+    "journal": "Results in Engineering",
+    "checked": "2026-12-24"
   }
 }

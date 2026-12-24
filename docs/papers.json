@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "papers": [
+    {
+      "doi": "10.1016/j.jpowsour.2026.242334",
+      "title": "Pore structure engineering and Fe-assisted local graphitization of coal-based hard carbon for sodium-ion batteries",
+      "journal": "Journal of Power Sources",
+      "issn": "0378-7753",
+      "published": "2027-03-01",
+      "authors": [
+        "Xiaodong Che",
+        "Ruizhe Guo",
+        "Zihao Fang",
+        "Yang Shu",
+        "Kui Huang",
+        "Sainan Liu"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.jpowsour.2026.242334",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": 8.1,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-24",
+      "id": "porestructureengineeringandfeassistedlocalgraphitizationofco"
+    },
     {
       "doi": "10.1016/j.rineng.2026.114827",
       "title": "One protocol, three architectures: biomass anatomy controls silicon distribution and rate–stability balance in hard carbon anodes for sodium-ion batteries",
@@ -24,8 +51,8 @@
       "key_points": [],
       "why_read": "",
       "kind": "new",
-      "impact": null,
-      "impact_source": null,
+      "impact": 4.4,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
       "added": "2026-12-23",
       "id": "oneprotocolthreearchitecturesbiomassanatomycontrolssilicondi"
     },
