@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "papers": [
+    {
+      "doi": "10.1016/j.electacta.2026.150665",
+      "title": "Binder-free hard carbon nanofiber anode enables extended-cycling sodium-ion full-cells with a Mg-stabilized P2-type cathode",
+      "journal": "Electrochimica Acta",
+      "issn": "0013-4686",
+      "published": "2027-02-01",
+      "authors": [
+        "Liliana T. Lopez Ch",
+        "Yiris Murillo",
+        "Nerly Mosquera",
+        "Vinícius D. Silva",
+        "Roberto M. Torresi",
+        "Jorge A. Calderón"
+      ],
+      "abstract": "",
+      "url": "https://doi.org/10.1016/j.electacta.2026.150665",
+      "citations": 0,
+      "score": null,
+      "summary_ko": "",
+      "key_points": [],
+      "why_read": "",
+      "kind": "new",
+      "impact": 5.5,
+      "impact_source": "JCR 임팩트팩터(제미나이 답변, 추정)",
+      "added": "2026-12-25",
+      "id": "binderfreehardcarbonnanofiberanodeenablesextendedcyclingsodi"
+    },
     {
       "doi": "10.1016/j.jpowsour.2026.242334",
       "title": "Pore structure engineering and Fe-assisted local graphitization of coal-based hard carbon for sodium-ion batteries",
